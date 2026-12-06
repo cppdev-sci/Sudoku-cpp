@@ -1,4 +1,4 @@
-![alt text](https://leo.it.tab.digital/s/tfb3jPBZD3pBRkZ)
+[alt text](https://leo.it.tab.digital/s/tfb3jPBZD3pBRkZ)
 # Sudoku-cpp
 A simple C++ console Sudoku
 This project started as a simple C++ programming practice. I'm still learning practicing so put this project open to the community to keep learning from others.
