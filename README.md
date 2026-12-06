@@ -1,4 +1,4 @@
-![Sudoku](../assets/front.png?raw=true)
+![Sudoku](../main/front.png?raw=true)
 # Sudoku-cpp
 A simple C++ console Sudoku
 This project started as a simple C++ programming practice. I'm still learning practicing so put this project open to the community to keep learning from others.
