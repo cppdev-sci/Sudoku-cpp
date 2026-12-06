@@ -3,7 +3,7 @@
 # Sudoku-cpp
 
 A simple C++ console Sudoku.
-This project started as a simple C++ programming practice. I'm still learning practicing so put this project open to the community to keep learning from others.
+This project started as a simple C++ programming practice. I'm still learning and practicing, so put this project open to the community to keep learning from others.
 A this initial stage, there are 3 classes.
 "Sudoku" class is intended to generate a valid Sudoku with the Ring Shift method and succesive random symmetry operations, and expose very basic methods.
 The "Sudoku" class also includes the Knuth's Dancing Link method (Algorithm X, thanks Claude!) to solve an incomplete Sudoku board, but is no useful in the context of the game because it may find solutions other's than the initially generated with the Ring Shift method.
