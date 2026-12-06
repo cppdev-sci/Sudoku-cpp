@@ -11,7 +11,7 @@ A second class called "sudokuPlay" is intended to manage the Sudoku in the main 
 The third class is ascii-fonts from [codewithnick](https://github.com/codewithnick/ascii-art), to print stylized text, very beatifull.
 
 # Features
-- It can generate playable n x n Sudoku boards, where n = 4, 9, 16, 25, 36, 49, 64 or 81 play.
+- It can generate playable n x n Sudoku boards, where n = 4, 9, 16, 25, 36, 49, 64 or 81.
 - Simple C++ implementation of the classes ready to play on console.
 
 # Classes capabilities
