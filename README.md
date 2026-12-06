@@ -24,4 +24,9 @@ A Sudoku object may be instaniated with 0, 1 or two arguments:
 - With 2 arguments you can specify the size and the number of hints.
 - The "sudokuPlay" class has a public interface to be managed in a very simple way in an implementation: it has ascii text methods to print relevant messages, it can print and update the boards during the game.
 
+# Compilation command line
+g++ -std=c++23 -o you-binary-name Sudoku-cpp_v.0.5.cpp Sudoku.cpp sudokuPlay.cpp printASCII.cpp
+
+
+
 
